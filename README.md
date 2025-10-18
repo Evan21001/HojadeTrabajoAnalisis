@@ -1,5 +1,7 @@
 # 🐳 Hoja de Trabajo - Docker Compose: Flask + PostgreSQL
 
+Marta Y Evan :)
+
 Este proyecto implementa una aplicación web multi-contenedor usando Docker Compose que integra:
 
 Estructura del proyecto y comando: docker compose up -d y docker ps
